@@ -5,4 +5,4 @@ Observation:
 * The models where SDIV outperforms Seive2_Initial are Kursawe, Osyczka, DTLZ1
 * It has this huge variance in it results that this is because it is too dependent on the initial population.
 
-Raw Results
+[Raw Results](https://github.com/vivekaxl/SeiveExperiments/blob/master/Seive/Results/OnlySDIV.txt)
